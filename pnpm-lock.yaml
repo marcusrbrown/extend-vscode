@@ -73,8 +73,8 @@ importers:
         specifier: 3.4.0
         version: 3.4.0
       eslint-plugin-node-dependencies:
-        specifier: 2.3.0
-        version: 2.3.0(eslint@10.15.0(jiti@2.7.0))
+        specifier: 2.4.0
+        version: 2.4.0(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-prettier:
         specifier: 5.5.0
         version: 5.5.0(eslint-config-prettier@10.1.1(eslint@10.15.0(jiti@2.7.0)))(eslint@10.15.0(jiti@2.7.0))(prettier@3.10.0)
@@ -2543,8 +2543,8 @@ packages:
     resolution: {integrity: sha512-4S3/9Nb7A2tiMcpzEQE9bQSlpeOz6WJkgryBuou/SA8W2x2c8Zf4j0NvTKBjv6qNhF9T79tmkecm/0CHqV0UGg==}
     engines: {node: '>=5.0.0'}
 
-  eslint-plugin-node-dependencies@2.3.0:
-    resolution: {integrity: sha512-BWwUPiDmzQN23ShrAzQcYNWB8/KLiLJ7RS2GJApCqFEPjqWGmAnZw5/hn9dm2tGLTynQRIYqKPT3sV2fjaIJtg==}
+  eslint-plugin-node-dependencies@2.4.0:
+    resolution: {integrity: sha512-EdDfzkm04UHWERCfIkszzxH1KTF5+0mUtSjQ0nVdh5Vd6SFDb2uidpZ2dJbLmTWsY9KneBHxUu2fwAPFinSHNg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: '>=9.38.0'
@@ -7748,7 +7748,7 @@ snapshots:
 
   eslint-plugin-no-only-tests@3.4.0: {}
 
-  eslint-plugin-node-dependencies@2.3.0(eslint@10.15.0(jiti@2.7.0)):
+  eslint-plugin-node-dependencies@2.4.0(eslint@10.15.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)
       eslint-json-compat-utils: 0.2.3(eslint@10.15.0(jiti@2.7.0))(jsonc-eslint-parser@3.1.0)
