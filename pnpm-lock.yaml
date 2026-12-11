@@ -20,7 +20,7 @@ importers:
     devDependencies:
       '@bfra.me/eslint-config':
         specifier: 0.54.0
-        version: 0.54.0(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/typescript-estree@8.75.0(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@vitest/eslint-plugin@1.6.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)(vitest@4.1.11))(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
+        version: 0.54.0(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/typescript-estree@8.75.0(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@vitest/eslint-plugin@1.6.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)(vitest@4.1.11))(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
       '@bfra.me/tsconfig':
         specifier: 0.13.0
         version: 0.13.0
@@ -67,8 +67,8 @@ importers:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)
       eslint-config-prettier:
-        specifier: 10.1.1
-        version: 10.1.1(eslint@10.16.0(jiti@2.7.0))
+        specifier: 10.2.0
+        version: 10.2.0(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-no-only-tests:
         specifier: 3.4.0
         version: 3.4.0
@@ -77,7 +77,7 @@ importers:
         version: 2.4.0(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-prettier:
         specifier: 5.5.0
-        version: 5.5.0(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0)
+        version: 5.5.0(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0)
       jiti:
         specifier: 2.7.0
         version: 2.7.0
@@ -2443,8 +2443,8 @@ packages:
     peerDependencies:
       eslint: ^9.5.0 || ^10.0.0
 
-  eslint-config-prettier@10.1.1:
-    resolution: {integrity: sha512-4EQQr6wXwS+ZJSzaR5ZCrYgLxqvUjdXctaEtBqHcbkW944B1NQyO4qpdHQbXBONfwxXdkAY81HH4+LUfrg+zPw==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -5438,7 +5438,7 @@ snapshots:
     dependencies:
       is-in-ci: 2.0.0
 
-  '@bfra.me/eslint-config@0.54.0(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/typescript-estree@8.75.0(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@vitest/eslint-plugin@1.6.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)(vitest@4.1.11))(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)':
+  '@bfra.me/eslint-config@0.54.0(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/typescript-estree@8.75.0(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3))(@vitest/eslint-plugin@1.6.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)(vitest@4.1.11))(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0))(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)':
     dependencies:
       '@bfra.me/es': 0.1.0
       '@eslint-community/eslint-plugin-eslint-comments': 4.8.1(eslint@10.16.0(jiti@2.7.0))
@@ -5468,8 +5468,8 @@ snapshots:
       typescript-eslint: 8.70.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
     optionalDependencies:
       '@vitest/eslint-plugin': 1.6.1(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)(vitest@4.1.11)
-      eslint-config-prettier: 10.1.1(eslint@10.16.0(jiti@2.7.0))
-      eslint-plugin-prettier: 5.5.0(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0)
+      eslint-config-prettier: 10.2.0(eslint@10.16.0(jiti@2.7.0))
+      eslint-plugin-prettier: 5.5.0(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0)
     transitivePeerDependencies:
       - '@eslint/json'
       - '@typescript-eslint/eslint-plugin'
@@ -7619,7 +7619,7 @@ snapshots:
       '@eslint/compat': 2.1.1(eslint@10.16.0(jiti@2.7.0))
       eslint: 10.16.0(jiti@2.7.0)
 
-  eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)):
+  eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)
 
@@ -7774,14 +7774,14 @@ snapshots:
       - supports-color
       - typescript
 
-  eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0):
+  eslint-plugin-prettier@5.5.0(eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.0):
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)
       prettier: 3.10.0
       prettier-linter-helpers: 1.0.1
       synckit: 0.11.12
     optionalDependencies:
-      eslint-config-prettier: 10.1.1(eslint@10.16.0(jiti@2.7.0))
+      eslint-config-prettier: 10.2.0(eslint@10.16.0(jiti@2.7.0))
 
   eslint-plugin-regexp@3.3.1(eslint@10.16.0(jiti@2.7.0)):
     dependencies:
